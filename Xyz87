@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday BAPALEI 🎉</title>
+</head>
+<body>
+  <audio autoplay loop>
+    <source src="music.mp3" type="audio/mp3">
+    Your browser does not support the audio element.
+  </audio>
+
+  <div class="container">
+    <img src="photo.jpg" alt="Bapalei" class="photo">
+    <h1>Happy Birthday BAPALEI! 🎂❤️</h1>
+    <p>Wishing you lots of joy, laughter, and all the things you love! 🥳</p>
+    <p>Even your friend, Swel, made a whole website for you 😁</p>
+    <p>💌 Surprise Instagram Message: <a href="https://instagram.com/yourprofile" target="_blank">Tap Here</a></p>
+  </div>
+</body>
+</html>
